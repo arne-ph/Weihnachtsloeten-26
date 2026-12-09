@@ -1,0 +1,201 @@
+(footprint "Rv3_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor, Axial_DIN0204 series, Axial, Horizontal, pin pitch=5.08mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
+	(tags "Resistor Axial_DIN0204 series Axial Horizontal pin pitch 5.08mm 0.167W length 3.6mm diameter 1.6mm")
+	(property "Reference" "R25"
+		(at 0.6 -0.000001 180)
+		(layer "F.SilkS")
+		(uuid "ac53ad07-4538-40d4-bd3d-e0dc9377d67f")
+		(effects
+			(font
+				(size 0.75 0.75)
+			)
+		)
+	)
+	(property "Value" "R"
+		(at 2.54 1.92 180)
+		(layer "F.Fab")
+		(uuid "959e6c06-6287-4b0e-a5b9-3154f800fac3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "990d0366-f5a2-4b8a-b41e-08901ee18133")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Resistor"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "22083607-ba36-413c-bc11-cce86f08f5ef")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "resistor/THT"
+		(at 0 0 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "35467aaa-6b45-4831-9b5b-5ab9f3bb3f46")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MNF PART NUMBER" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bec1b66f-42cb-4957-8ab1-5b148cfa1f7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PARTNO" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4d0764d2-e98c-438f-9544-24901652670c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "R_*")
+	(sheetname "/")
+	(sheetfile "Rp2040hohoho.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.2 -0.920001)
+		(end 4.4 -0.920001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "52471e44-6077-4933-93e4-7c49a3fd1347")
+	)
+	(fp_line
+		(start -3.2 0.92)
+		(end 4.4 0.92)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "16ed30e6-93c5-449b-94a7-ddd6bb2df102")
+	)
+	(fp_poly
+		(pts
+			(xy -4.700002 -1.149999) (xy 5.900002 -1.150002) (xy 5.9 1.149998) (xy -4.699998 1.150001)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8d1e081f-9dba-4397-99a1-ff24f423c4c9")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0.739999 -0.000002)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ec066648-398a-4cfb-884f-a71b5411cb99")
+	)
+	(fp_line
+		(start 5.08 0.000001)
+		(end 4.339999 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55df1ffe-02cf-4a65-aec9-70263cde02b2")
+	)
+	(fp_poly
+		(pts
+			(xy -4.200001 -0.799995) (xy 4.339997 -0.800002) (xy 4.34 0.800003) (xy -4.199998 0.799998)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "600a4079-d8d8-43a0-b7d9-4e5ddef4b88a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.1 0.000001 180)
+		(layer "F.Fab")
+		(uuid "f5d81bf9-7864-4987-b391-888337ec952f")
+		(effects
+			(font
+				(size 0.72 0.72)
+				(thickness 0.108)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -3.9 0)
+		(size 1.4 2.2)
+		(drill 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.3571428571)
+		(uuid "b0072d0e-0a9d-4ff7-b970-513ea190f823")
+	)
+	(pad "2" thru_hole roundrect
+		(at 5.08 0.000001)
+		(size 1.399988 2.199998)
+		(drill 0.7
+			(offset 0.000006 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.3571428571)
+		(uuid "b84d6fa6-8a21-42f5-bede-25854142f536")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Resistor_THT.3dshapes/R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
